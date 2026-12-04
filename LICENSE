@@ -1,0 +1,10 @@
+Lizenzstand
+
+Die Zusammenfassung basiert auf Max Schaldachs Vorlage, überarbeitet
+von Loris Hliddal. Die acht übernommenen Abbildungen behalten ihren
+bisherigen Lizenzstatus.
+Eine öffentliche Lizenz der Fachinhalte ist für diesen Stand nicht festgelegt.
+
+Das enthaltene Hliddal Typst-Template steht unter der MIT-Lizenz
+(siehe vendor/packages/local/zsf/0.1.0/LICENSE). Carlito und NewCM Sans Math
+behalten ihre eigenen Lizenzen im Verzeichnis fonts/ desselben Snapshots.

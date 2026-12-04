@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "analysis1-hs2025",
+  "kind": "zsf",
+  "title": "Analysis I",
+  "semesterCode": "hs2025",
+  "semesterLabel": "HS 2025",
+  "status": "archive",
+  "githubRepository": "lhliddal/eth-analysis1-zsf-hs2025-hliddal",
+  "pdfFilename": "analysis1_hs2025_hliddal.pdf",
+  "presentation": {
+    "drawingNumber": "AN I · HS25",
+    "description": "Analysis I mit Folgen und Reihen, komplexen Zahlen, Differentialrechnung und Integralen.",
+    "stage": "final-stretch",
+    "diagram": "analysis",
+    "credits": "Fachliche Vorlage: Max Schaldach. Überarbeitung: Loris Hliddal."
+  },
+  "releaseBaseline": "v0.0.0"
+}
