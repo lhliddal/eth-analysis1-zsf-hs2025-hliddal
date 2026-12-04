@@ -48,10 +48,6 @@ jobs:
       - uses: ./.github/actions/build
         with:
           release-id: ${{ steps.version.outputs.tag }}
-      - name: Check the four-page limit
-        run: |
-          pages=$(pdfinfo "$(make -s print-pdf-basename).pdf" | awk '/^Pages:/ {print $2}')
-          test -n "$pages" && test "$pages" -le 4
       - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ github.token }}

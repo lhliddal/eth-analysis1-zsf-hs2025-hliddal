@@ -65,6 +65,13 @@ identity: build
 ## check — Build, PDF-Identität und Seitenbudget prüfen
 check: identity check-pages
 
+print-pdf-basename:
+	@echo "$(PDF_BASENAME)"
+
+release-proof:
+	@mkdir -p build
+	@shasum -a 256 "$(PDF_BASENAME).pdf" > build/main.pdf.sha256
+
 ## fmt — Quelltext formatieren
 fmt:
 	@if command -v typstyle >/dev/null; then typstyle -i main.typ chapters/*.typ; echo "fmt: ok"; else echo "typstyle nicht installiert"; fi
