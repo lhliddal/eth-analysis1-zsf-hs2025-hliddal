@@ -130,15 +130,12 @@ Der Cosinus und Sinus sind phasenversetzt:
 #formula(align: left, pad: "normal", breakable: true)[Die wichtigsten Identitäten lauten][
   $ cosh(x)=(e^x+e^(-x))/2 quad sinh(x)=(e^x-e^(-x))/2 $
   #sep()
-  $ cosh^2 (x)-sinh^2 (x)=1 $
-  #sep()
-  $ cosh(2x)=cosh^2 (x)+sinh^2 (x) $
+  $ cosh^2 (x)-sinh^2 (x)=1 quad cosh(2x)=cosh^2 (x)+sinh^2 (x) $
   #sep()
   $ sinh(x/2)=plus.minus sqrt((cosh(x)-1)/2) $
   $ cosh(x/2)=plus.minus sqrt((cosh(x)+1)/2) $
   #sep()
-  $ sinh(Arcosh(x))=sqrt(x^2-1) $
-  $ cosh(Arsinh(x))=sqrt(x^2+1) $
+  $ sinh(Arcosh(x))=sqrt(x^2-1) quad cosh(Arsinh(x))=sqrt(x^2+1) $
   #sep()
   $ cosh(a plus.minus b)=cosh(a)cosh(b) plus.minus sinh(a)sinh(b) $
   #sep()

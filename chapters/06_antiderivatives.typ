@@ -88,7 +88,7 @@
   $ integral 1/(x ln(x)) dif x=ln(ln(abs(x)))+C $
 ]
 
-#formula(align: left, pad: "normal")[Trigonometrische Funktionen:][
+#formula(align: left, pad: "normal", breakable: false)[Trigonometrische Funktionen:][
   $ integral sin(markA(a x)) dif x=-1/markA(a) cos(markA(a x))+C $
   #sep()
   $ integral cos(markA(a x)) dif x=1/markA(a) sin(markA(a x))+C $

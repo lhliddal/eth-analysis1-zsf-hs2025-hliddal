@@ -94,12 +94,14 @@ Die Fläche zwischen einer Kurve und der $y$-Achse beträgt:
   [Parametrisiert:], [$ A'=integral_a^b x(t) dot(y)(t) dif t $],
 )
 
-Die *Sektorfläche* ist die Fläche zwischen dem Ursprung und zwei Punkten einer Kurve:
-#formula(align: left, pad: "normal")[
-  $ S=plus.minus 1/2 integral_(t_1)^(t_2) (x(t) dot(y)(t)-dot(x)(t)y(t)) dif t $
-  $ =plus.minus 1/2 integral_(phi_1)^(phi_2) rho(phi)^2 dif phi $
+#block(breakable: false)[
+  Die *Sektorfläche* ist die Fläche zwischen dem Ursprung und zwei Punkten einer Kurve:
+  #formula(align: left, pad: "normal")[
+    $ S=plus.minus 1/2 integral_(t_1)^(t_2) (x(t) dot(y)(t)-dot(x)(t)y(t)) dif t $
+    $ =plus.minus 1/2 integral_(phi_1)^(phi_2) rho(phi)^2 dif phi $
+  ]
+  positiv, wenn die Fläche links der Kurve ist und negativ, wenn sie rechts der Kurve ist.
 ]
-positiv, wenn die Fläche links der Kurve ist und negativ, wenn sie rechts der Kurve ist.
 
 #block(breakable: false)[
   Die *Bogenlänge* einer Kurve oder Funktion:
@@ -150,16 +152,17 @@ wobei $G(x)$ und $H(y)$ die Ausdehnung in $y$- und $x$-Richtung sind, $a$ und $b
 Das #kw[Massenträgheitsmoment] gibt die Trägheit eines starren Körpers gegenüber einer Änderung seiner Winkelgeschwindigkeit während der Drehung um eine bestimmte Achse an:
 
 #formula(align: left, pad: "normal")[Massenträgheitsmoment um die $y$-Achse][
-  $ theta_y=integral_a^b rho(x) x^2 G(x) dif x $
-
+  #formula-line($theta_y=integral_a^b rho(x) x^2 G(x) dif x$, [wobei $rho$ die Dichte ist.])
 ]
 
-wobei $rho$ die Dichte ist. Für $rho=1$ sei das *Flächenträgheitsmoment*:
+#block(breakable: false)[
+  Für $rho=1$ sei das *Flächenträgheitsmoment*:
 
-#tabular(header: false, cols: (0.59, 1.96), colsep: "tight",
-  [$x$-Achse:], [$ I_x=1/3 integral_a^b f(x)^3 dif x=integral_c^d y^2 f(y) dif y $],
-  [$y$-Achse:], [$ I_y=integral_a^b x^2 f(x) dif x $],
-)
+  #tabular(header: false, cols: (0.59, 1.96), colsep: "tight",
+    [$x$-Achse:], [$ I_x=1/3 integral_a^b f(x)^3 dif x=integral_c^d y^2 f(y) dif y $],
+    [$y$-Achse:], [$ I_y=integral_a^b x^2 f(x) dif x $],
+  )
+]
 
 Das polare Flächenträgheitsmoment einer Kreisscheibe beträgt:
 #formula(align: left, pad: "normal")[$ I_0=1/2 pi r^4=I_x+I_y $]
