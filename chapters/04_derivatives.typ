@@ -9,7 +9,7 @@ Die #kw[Ableitung] beschreibt die Änderungsrate einer Funktion
 #idx("Produktregel")
 #idx("Quotientenregel")
 #idx("Kettenregel")
-#tabular(header: false, cols: (0.78, 1.95), rows: "roomy", colsep: "tight",
+#tabular(header: false, cols: (0.78, 1.95), colsep: "tight",
   [Potenz:], [$(x^n)'=n x^(n-1)$],
   [Addition:], [$(f(x)+g(x))'=f'(x)+g'(x)$],
   [Multiplikation:], [$(markA(f(x)) markB(g(x)))'=markA(f'(x)) markB(g(x))+markA(f(x)) markB(g'(x))$],
@@ -138,7 +138,7 @@ Der Normalenvektor zeigt zum Mittelpunkt der Ellipse
   #formula(align: left, pad: "tight")[
     #lbl[Parametrisiert mit $t in [0,2pi]$:]
     $ accent(r, arrow.r)(t)=(plus.minus a cosh(t), y_0+b sinh(t)) $
-    #note[$y_0$ ist eine Verschiebung in $y$-Richtung]
+    #note(math-bounds: true)[$y_0$ ist eine Verschiebung in $y$-Richtung]
     #lbl[Implizit:]
     $ (x/a)^2-(y/b)^2=1 $
     #lbl[Explizit:]
